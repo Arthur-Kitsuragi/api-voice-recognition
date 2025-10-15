@@ -1,0 +1,7 @@
+.pytest_cache/
+__pycache__/
+app/__pycache__/
+config/__pycache__/
+source/__pycache__/
+tests/__pycache__/
+.env
